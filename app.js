@@ -8,7 +8,7 @@ if ('serviceWorker' in navigator) {
 }
 
 // Weather API configuration
-const WEATHER_API_KEY = '8c3e37a5578c2a3e3e37a5578c2a3e3'; // Free tier key
+const WEATHER_API_KEY = '50544a1b5fdb8f69b4367d12aa1ce8a6'; // Free tier key
 const PREFECTURES = {
     '北海道': { lat: 43.2332, lon: 142.5658 },
     '青森県': { lat: 40.8244, lon: 140.7469 },
